@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-12-23T16:07:14.126Z",
+  "counts": {
+    "countries": 250,
+    "isoCountries": 249,
+    "nationalities": 254,
+    "nationalityStatuses": 4,
+    "admin1": 3803,
+    "admin2": 47802,
+    "cities": 70271
+  },
+  "datasets": [
+    {
+      "key": "geonames",
+      "name": "GeoNames",
+      "url": "https://www.geonames.org",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "This product uses data from GeoNames (https://www.geonames.org), licensed under CC BY 4.0.",
+      "retrievedAt": "2026-12-23T16:07:14.126Z",
+      "files": [
+        "countryInfo.txt",
+        "admin1CodesASCII.txt",
+        "admin2Codes.txt",
+        "cities5000.txt (from cities5000.zip)"
+      ]
+    },
+    {
+      "key": "mledoze",
+      "name": "mledoze/countries",
+      "url": "https://github.com/mledoze/countries",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "Country, currency and nationality data derived from mledoze/countries (https://github.com/mledoze/countries), licensed under ODbL 1.0.",
+      "retrievedAt": "2026-12-23T16:07:14.126Z",
+      "files": [
+        "countries.json"
+      ]
+    }
+  ],
+  "notes": [
+    "Countries: 249 officially assigned ISO 3166-1 alpha-2 codes plus Kosovo (XK, user-assigned).",
+    "Nationalities: English demonyms for every country/territory, disambiguated when shared, plus stateless/refugee/asylum-seeker/prefer-not-to-say statuses.",
+    "Cities: GeoNames cities with population > 5000; districts (admin2) and regions (admin1) follow GeoNames codes.",
+    "Countries without admin1 in GeoNames (e.g. Singapore, Monaco, Vatican City) have no region level; their cities are listed directly under the country."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "ranAt": "2026-12-27T06:19:09.465Z",
+  "base": "http://127.0.0.1:54026",
+  "dbPath": "/var/folders/pw/180z785x6yz0kcfgj7c018d80000gn/T/staydirect-e2e-9yexyf/e2e.db",
+  "results": [
+    {
+      "id": "J01",
+      "name": "Guest registers a new account and signs in again",
+      "status": "PASS",
+      "detail": "registered e2e_guest_1798352306395@example.test, signed out, signed in, wrong password rejected",
+      "ms": 4619
+    },
+    {
+      "id": "J02",
+      "name": "Destination search with autocomplete, dates and capacity",
+      "status": "PASS",
+      "detail": "autocomplete \"Nair\" → Nairobi; typo \"Nairboi\" → suggestion; search 2027-02-05 → 2027-02-08; 2 cards",
+      "ms": 3051
+    },
+    {
+      "id": "J02b",
+      "name": "Check-out auto-adjusts when check-in moves past it",
+      "status": "PASS",
+      "detail": "check-in moved to 2027-02-27 → check-out auto-adjusted to 2027-02-28",
+      "ms": 1530
+    },
+    {
+      "id": "J03",
+      "name": "Guest completes a booking with the sandbox card and receives a receipt",
+      "status": "PASS",
+      "detail": "booking 9 confirmed ref SD-CARD-DA79D282D3; commission 51; overlap → 409",
+      "ms": 2009
+    },
+    {
+      "id": "J04",
+      "name": "A second guest cannot book the same dates (server-side overlap guard)",
+      "status": "PASS",
+      "detail": "browser attempt refused with friendly error; no booking row created",
+      "ms": 3625
+    },
+    {
+      "id": "J05",
+      "name": "Guest cancels a booking and the dates become available again",
+      "status": "PASS",
+      "detail": "blocked before → cancelled in Trips → available and re-bookable after (201)",
+      "ms": 3894
+    },
+    {
+      "id": "J06",
+      "name": "Host creates a listing, admin approves and grades it; host sees the dashboard",
+      "status": "PASS",
+      "detail": "listing 10 created (pending), edited, shown in dashboard; self-grading blocked (403)",
+      "ms": 3516
+    },
+    {
+      "id": "J07",
+      "name": "Admin approves and grades a listing, and reads the BI panel",
+      "status": "PASS",
+      "detail": "listing approved with grade 4; BI panel shows GMV/commission/reservations/occupancy/destinations; empty window is zero-safe",
+      "ms": 4556
+    },
+    {
+      "id": "J08",
+      "name": "Switch language to Arabic (RTL) and display currency; settings persist across refresh",
+      "status": "PASS",
+      "detail": "ar → dir=rtl; fr → ltr; EUR persisted (EUR); headline \"Trouvez un séjour.\nRéservez en direct.\"",
+      "ms": 3855
+    },
+    {
+      "id": "J09",
+      "name": "Session, language, currency and bookings survive a page refresh",
+      "status": "PASS",
+      "detail": "signed-in header and trips list (7 refs) unchanged after refresh (before 7)",
+      "ms": 3727
+    },
+    {
+      "id": "J10",
+      "name": "Data persists after the server process is restarted",
+      "status": "PASS",
+      "detail": "server killed and restarted on the same DB; token, bookings and property still served",
+      "ms": 3222
+    },
+    {
+      "id": "J11",
+      "name": "Mobile (390×844): navigation menu opens and a booking completes without horizontal scroll",
+      "status": "PASS",
+      "detail": "390px viewport: overflow 0, menu opens (aria-expanded=true), Explore opens, booking confirmed",
+      "ms": 5434
+    }
+  ]
+}

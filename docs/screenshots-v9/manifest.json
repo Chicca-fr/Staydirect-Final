@@ -1,0 +1,33 @@
+{
+  "capturedAt": "2026-12-27T06:11:06.040Z",
+  "note": "Preliminary screenshot set for v9 — not the final assessment screenshots (those live in docs/final-screenshots, git-ignored).",
+  "shots": [
+    "01-home",
+    "02-explore",
+    "03-hosts",
+    "04-register",
+    "05-login",
+    "06-property-detail",
+    "07-guest-dashboard",
+    "08-booking-widget",
+    "09-payment",
+    "10-confirmation",
+    "11-receipt",
+    "12-receipt-print-view",
+    "12-receipt-print-view.pdf",
+    "13-trips",
+    "14-cancel-confirm",
+    "15-cancelled",
+    "16-rewards",
+    "17-profile",
+    "18-account-menu",
+    "19-language-arabic-rtl",
+    "20-currency-eur-french",
+    "21-partner-dashboard",
+    "22-admin-dashboard-bi",
+    "23-admin-bi-panel",
+    "24-mobile-home",
+    "25-mobile-nav-open",
+    "26-mobile-property"
+  ]
+}

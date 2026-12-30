@@ -1,0 +1,251 @@
+code	iso3	numeric_code	name	official_name	region	subregion	currency_code	currency_name	phone_code	capital	latitude	longitude	geoname_id	is_iso	search_name
+AF	AFG	004	Afghanistan	Islamic Republic of Afghanistan	Asia	Southern Asia	AFN	Afghan afghani	+93	Kabul	33	65	1149361	1	afghanistan islamic republic of afghanistan
+AX	ALA	248	Åland Islands	Åland Islands	Europe	Northern Europe	EUR	Euro	+35818	Mariehamn	60.116667	19.9	661882	1	aland islands
+AL	ALB	008	Albania	Republic of Albania	Europe	Southeast Europe	ALL	Albanian lek	+355	Tirana	41	20	783754	1	albania republic of albania
+DZ	DZA	012	Algeria	People's Democratic Republic of Algeria	Africa	Northern Africa	DZD	Algerian dinar	+213	Algiers	28	3	2589581	1	algeria people's democratic republic of algeria
+AS	ASM	016	American Samoa	American Samoa	Oceania	Polynesia	USD	United States dollar	+1684	Pago Pago	-14.33333333	-170	5880801	1	american samoa
+AD	AND	020	Andorra	Principality of Andorra	Europe	Southern Europe	EUR	Euro	+376	Andorra la Vella	42.5	1.5	3041565	1	andorra principality of andorra
+AO	AGO	024	Angola	Republic of Angola	Africa	Middle Africa	AOA	Angolan kwanza	+244	Luanda	-12.5	18.5	3351879	1	angola republic of angola
+AI	AIA	660	Anguilla	Anguilla	Americas	Caribbean	XCD	Eastern Caribbean dollar	+1264	The Valley	18.25	-63.16666666	3573511	1	anguilla
+AQ	ATA	010	Antarctica	Antarctica	Antarctic						-90	0	6697173	1	antarctica
+AG	ATG	028	Antigua and Barbuda	Antigua and Barbuda	Americas	Caribbean	XCD	Eastern Caribbean dollar	+1268	Saint John's	17.05	-61.8	3576396	1	antigua and barbuda
+AR	ARG	032	Argentina	Argentine Republic	Americas	South America	ARS	Argentine peso	+54	Buenos Aires	-34	-64	3865483	1	argentina argentine republic
+AM	ARM	051	Armenia	Republic of Armenia	Asia	Western Asia	AMD	Armenian dram	+374	Yerevan	40	45	174982	1	armenia republic of armenia
+AW	ABW	533	Aruba	Aruba	Americas	Caribbean	AWG	Aruban florin	+297	Oranjestad	12.5	-69.96666666	3577279	1	aruba
+AU	AUS	036	Australia	Commonwealth of Australia	Oceania	Australia and New Zealand	AUD	Australian dollar	+61	Canberra	-27	133	2077456	1	australia commonwealth of australia
+AT	AUT	040	Austria	Republic of Austria	Europe	Central Europe	EUR	Euro	+43	Vienna	47.33333333	13.33333333	2782113	1	austria republic of austria
+AZ	AZE	031	Azerbaijan	Republic of Azerbaijan	Asia	Western Asia	AZN	Azerbaijani manat	+994	Baku	40.5	47.5	587116	1	azerbaijan republic of azerbaijan
+BS	BHS	044	Bahamas	Commonwealth of the Bahamas	Americas	Caribbean	BSD	Bahamian dollar	+1242	Nassau	24.25	-76	3572887	1	bahamas commonwealth of the bahamas
+BH	BHR	048	Bahrain	Kingdom of Bahrain	Asia	Western Asia	BHD	Bahraini dinar	+973	Manama	26	50.55	290291	1	bahrain kingdom of bahrain
+BD	BGD	050	Bangladesh	People's Republic of Bangladesh	Asia	Southern Asia	BDT	Bangladeshi taka	+880	Dhaka	24	90	1210997	1	bangladesh people's republic of bangladesh
+BB	BRB	052	Barbados	Barbados	Americas	Caribbean	BBD	Barbadian dollar	+1246	Bridgetown	13.16666666	-59.53333333	3374084	1	barbados
+BY	BLR	112	Belarus	Republic of Belarus	Europe	Eastern Europe	BYN	Belarusian ruble	+375	Minsk	53	28	630336	1	belarus republic of belarus
+BE	BEL	056	Belgium	Kingdom of Belgium	Europe	Western Europe	EUR	Euro	+32	Brussels	50.83333333	4	2802361	1	belgium kingdom of belgium
+BZ	BLZ	084	Belize	Belize	Americas	Central America	BZD	Belize dollar	+501	Belmopan	17.25	-88.75	3582678	1	belize
+BJ	BEN	204	Benin	Republic of Benin	Africa	Western Africa	XOF	West African CFA franc	+229	Porto-Novo	9.5	2.25	2395170	1	benin republic of benin
+BM	BMU	060	Bermuda	Bermuda	Americas	North America	BMD	Bermudian dollar	+1441	Hamilton	32.33333333	-64.75	3573345	1	bermuda
+BT	BTN	064	Bhutan	Kingdom of Bhutan	Asia	Southern Asia	BTN	Bhutanese ngultrum	+975	Thimphu	27.5	90.5	1252634	1	bhutan kingdom of bhutan
+BO	BOL	068	Bolivia	Plurinational State of Bolivia	Americas	South America	BOB	Bolivian boliviano	+591	Sucre	-17	-65	3923057	1	bolivia plurinational state of bolivia
+BA	BIH	070	Bosnia and Herzegovina	Bosnia and Herzegovina	Europe	Southeast Europe	BAM	Bosnia and Herzegovina convertible mark	+387	Sarajevo	44	18	3277605	1	bosnia and herzegovina
+BW	BWA	072	Botswana	Republic of Botswana	Africa	Southern Africa	BWP	Botswana pula	+267	Gaborone	-22	24	933860	1	botswana republic of botswana
+BV	BVT	074	Bouvet Island	Bouvet Island	Antarctic		NOK	Krone	+47		-54.43333333	3.4	3371123	1	bouvet island
+BR	BRA	076	Brazil	Federative Republic of Brazil	Americas	South America	BRL	Brazilian real	+55	Brasília	-10	-55	3469034	1	brazil federative republic of brazil
+IO	IOT	086	British Indian Ocean Territory	British Indian Ocean Territory	Africa	Eastern Africa	USD	United States dollar	+246	Diego Garcia	-6	71.5	1282588	1	british indian ocean territory
+VG	VGB	092	British Virgin Islands	Virgin Islands	Americas	Caribbean	USD	United States dollar	+1284	Road Town	18.431383	-64.62305	3577718	1	british virgin islands virgin islands
+BN	BRN	096	Brunei	Nation of Brunei, Abode of Peace	Asia	South-Eastern Asia	BND	Brunei dollar	+673	Bandar Seri Begawan	4.5	114.66666666	1820814	1	brunei nation of brunei, abode of peace
+BG	BGR	100	Bulgaria	Republic of Bulgaria	Europe	Southeast Europe	EUR	Euro	+359	Sofia	43	25	732800	1	bulgaria republic of bulgaria
+BF	BFA	854	Burkina Faso	Burkina Faso	Africa	Western Africa	XOF	West African CFA franc	+226	Ouagadougou	13	-2	2361809	1	burkina faso
+BI	BDI	108	Burundi	Republic of Burundi	Africa	Eastern Africa	BIF	Burundian franc	+257	Gitega	-3.5	30	433561	1	burundi republic of burundi
+CV	CPV	132	Cabo Verde	Republic of Cabo Verde	Africa	Western Africa	CVE	Cape Verdean escudo	+238	Praia	16	-24	3374766	1	cabo verde republic of cabo verde cape verde
+KH	KHM	116	Cambodia	Kingdom of Cambodia	Asia	South-Eastern Asia	KHR	Cambodian riel	+855	Phnom Penh	13	105	1831722	1	cambodia kingdom of cambodia
+CM	CMR	120	Cameroon	Republic of Cameroon	Africa	Middle Africa	XAF	Central African CFA franc	+237	Yaoundé	6	12	2233387	1	cameroon republic of cameroon
+CA	CAN	124	Canada	Canada	Americas	North America	CAD	Canadian dollar	+1204	Ottawa	60	-95	6251999	1	canada
+BQ	BES	535	Caribbean Netherlands	Bonaire, Sint Eustatius and Saba	Americas	Caribbean	USD	United States dollar	+599	Kralendijk	12.18	-68.25	7626844	1	caribbean netherlands bonaire, sint eustatius and saba bonaire, saint eustatius and saba
+KY	CYM	136	Cayman Islands	Cayman Islands	Americas	Caribbean	KYD	Cayman Islands dollar	+1345	George Town	19.5	-80.5	3580718	1	cayman islands
+CF	CAF	140	Central African Republic	Central African Republic	Africa	Middle Africa	XAF	Central African CFA franc	+236	Bangui	7	21	239880	1	central african republic
+TD	TCD	148	Chad	Republic of Chad	Africa	Middle Africa	XAF	Central African CFA franc	+235	N'Djamena	15	19	2434508	1	chad republic of chad
+CL	CHL	152	Chile	Republic of Chile	Americas	South America	CLP	Chilean peso	+56	Santiago	-30	-71	3895114	1	chile republic of chile
+CN	CHN	156	China	People's Republic of China	Asia	Eastern Asia	CNY	Chinese yuan	+86	Beijing	35	105	1814991	1	china people's republic of china
+CX	CXR	162	Christmas Island	Territory of Christmas Island	Oceania	Australia and New Zealand	AUD	Australian dollar	+61	Flying Fish Cove	-10.5	105.66666666	2078138	1	christmas island territory of christmas island
+CC	CCK	166	Cocos (Keeling) Islands	Territory of the Cocos (Keeling) Islands	Oceania	Australia and New Zealand	AUD	Australian dollar	+61	West Island	-12.5	96.83333333	1547376	1	cocos (keeling) islands territory of the cocos (keeling) islands cocos islands
+CO	COL	170	Colombia	Republic of Colombia	Americas	South America	COP	Colombian peso	+57	Bogotá	4	-72	3686110	1	colombia republic of colombia
+KM	COM	174	Comoros	Union of the Comoros	Africa	Eastern Africa	KMF	Comorian franc	+269	Moroni	-12.16666666	44.25	921929	1	comoros union of the comoros
+CG	COG	178	Congo	Republic of the Congo	Africa	Middle Africa	XAF	Central African CFA franc	+242	Brazzaville	-1	15	2260494	1	congo republic of the congo congo brazzaville
+CK	COK	184	Cook Islands	Cook Islands	Oceania	Polynesia	CKD	Cook Islands dollar	+682	Avarua	-21.23333333	-159.76666666	1899402	1	cook islands
+CR	CRI	188	Costa Rica	Republic of Costa Rica	Americas	Central America	CRC	Costa Rican colón	+506	San José	10	-84	3624060	1	costa rica republic of costa rica
+CI	CIV	384	Côte d'Ivoire	Republic of Côte d'Ivoire	Africa	Western Africa	XOF	West African CFA franc	+225	Yamoussoukro	8	-5	2287781	1	cote d'ivoire republic of cote d'ivoire ivory coast
+HR	HRV	191	Croatia	Republic of Croatia	Europe	Southeast Europe	EUR	Euro	+385	Zagreb	45.16666666	15.5	3202326	1	croatia republic of croatia
+CU	CUB	192	Cuba	Republic of Cuba	Americas	Caribbean	CUP	Cuban peso	+53	Havana	21.5	-80	3562981	1	cuba republic of cuba
+CW	CUW	531	Curaçao	Country of Curaçao	Americas	Caribbean	XCG	Caribbean guilder	+599	Willemstad	12.116667	-68.933333	7626836	1	curacao country of curacao
+CY	CYP	196	Cyprus	Republic of Cyprus	Europe	Southern Europe	EUR	Euro	+357	Nicosia	35	33	146669	1	cyprus republic of cyprus
+CZ	CZE	203	Czechia	Czech Republic	Europe	Central Europe	CZK	Czech koruna	+420	Prague	49.75	15.5	3077311	1	czechia czech republic
+DK	DNK	208	Denmark	Kingdom of Denmark	Europe	Northern Europe	DKK	Danish krone	+45	Copenhagen	56	10	2623032	1	denmark kingdom of denmark
+DJ	DJI	262	Djibouti	Republic of Djibouti	Africa	Eastern Africa	DJF	Djiboutian franc	+253	Djibouti	11.5	43	223816	1	djibouti republic of djibouti
+DM	DMA	212	Dominica	Commonwealth of Dominica	Americas	Caribbean	XCD	Eastern Caribbean dollar	+1767	Roseau	15.41666666	-61.33333333	3575830	1	dominica commonwealth of dominica
+DO	DOM	214	Dominican Republic	Dominican Republic	Americas	Caribbean	DOP	Dominican peso	+1809	Santo Domingo	19	-70.66666666	3508796	1	dominican republic
+CD	COD	180	DR Congo	Democratic Republic of the Congo	Africa	Middle Africa	CDF	Congolese franc	+243	Kinshasa	0	25	203312	1	dr congo democratic republic of the congo congo kinshasa drc
+EC	ECU	218	Ecuador	Republic of Ecuador	Americas	South America	USD	United States dollar	+593	Quito	-2	-77.5	3658394	1	ecuador republic of ecuador
+EG	EGY	818	Egypt	Arab Republic of Egypt	Africa	Northern Africa	EGP	Egyptian pound	+20	Cairo	27	30	357994	1	egypt arab republic of egypt
+SV	SLV	222	El Salvador	Republic of El Salvador	Americas	Central America	USD	United States dollar	+503	San Salvador	13.83333333	-88.91666666	3585968	1	el salvador republic of el salvador
+GQ	GNQ	226	Equatorial Guinea	Republic of Equatorial Guinea	Africa	Middle Africa	XAF	Central African CFA franc	+240	Ciudad de la Paz	2	10	2309096	1	equatorial guinea republic of equatorial guinea
+ER	ERI	232	Eritrea	State of Eritrea	Africa	Eastern Africa	ERN	Eritrean nakfa	+291	Asmara	15	39	338010	1	eritrea state of eritrea
+EE	EST	233	Estonia	Republic of Estonia	Europe	Northern Europe	EUR	Euro	+372	Tallinn	59	26	453733	1	estonia republic of estonia
+SZ	SWZ	748	Eswatini	Kingdom of Eswatini	Africa	Southern Africa	SZL	Swazi lilangeni	+268	Lobamba	-26.5	31.5	934841	1	eswatini kingdom of eswatini swaziland
+ET	ETH	231	Ethiopia	Federal Democratic Republic of Ethiopia	Africa	Eastern Africa	ETB	Ethiopian birr	+251	Addis Ababa	8	38	337996	1	ethiopia federal democratic republic of ethiopia
+FK	FLK	238	Falkland Islands	Falkland Islands	Americas	South America	FKP	Falkland Islands pound	+500	Stanley	-51.75	-59	3474414	1	falkland islands
+FO	FRO	234	Faroe Islands	Faroe Islands	Europe	Northern Europe	DKK	Danish krone	+298	Tórshavn	62	-7	2622320	1	faroe islands
+FJ	FJI	242	Fiji	Republic of Fiji	Oceania	Melanesia	FJD	Fijian dollar	+679	Suva	-18	175	2205218	1	fiji republic of fiji
+FI	FIN	246	Finland	Republic of Finland	Europe	Northern Europe	EUR	Euro	+358	Helsinki	64	26	660013	1	finland republic of finland
+FR	FRA	250	France	French Republic	Europe	Western Europe	EUR	Euro	+33	Paris	46	2	3017382	1	france french republic
+GF	GUF	254	French Guiana	Guiana	Americas	South America	EUR	Euro	+594	Cayenne	4	-53	3381670	1	french guiana guiana
+PF	PYF	258	French Polynesia	French Polynesia	Oceania	Polynesia	XPF	CFP franc	+689	Papeetē	-15	-140	4030656	1	french polynesia
+TF	ATF	260	French Southern and Antarctic Lands	Territory of the French Southern and Antarctic Lands	Antarctic		EUR	Euro	+262	Port-aux-Français	-49.25	69.167	1546748	1	french southern and antarctic lands territory of the french southern and antarctic lands french southern territories
+GA	GAB	266	Gabon	Gabonese Republic	Africa	Middle Africa	XAF	Central African CFA franc	+241	Libreville	-1	11.75	2400553	1	gabon gabonese republic
+GM	GMB	270	Gambia	Republic of the Gambia	Africa	Western Africa	GMD	dalasi	+220	Banjul	13.46666666	-16.56666666	2413451	1	gambia republic of the gambia
+GE	GEO	268	Georgia	Georgia	Asia	Western Asia	GEL	lari	+995	Tbilisi	42	43.5	614540	1	georgia
+DE	DEU	276	Germany	Federal Republic of Germany	Europe	Western Europe	EUR	Euro	+49	Berlin	51	9	2921044	1	germany federal republic of germany
+GH	GHA	288	Ghana	Republic of Ghana	Africa	Western Africa	GHS	Ghanaian cedi	+233	Accra	8	-2	2300660	1	ghana republic of ghana
+GI	GIB	292	Gibraltar	Gibraltar	Europe	Southern Europe	GIP	Gibraltar pound	+350	Gibraltar	36.13333333	-5.35	2411586	1	gibraltar
+GR	GRC	300	Greece	Hellenic Republic	Europe	Southern Europe	EUR	Euro	+30	Athens	39	22	390903	1	greece hellenic republic
+GL	GRL	304	Greenland	Greenland	Americas	North America	DKK	krone	+299	Nuuk	72	-40	3425505	1	greenland
+GD	GRD	308	Grenada	Grenada	Americas	Caribbean	XCD	Eastern Caribbean dollar	+1473	St. George's	12.11666666	-61.66666666	3580239	1	grenada
+GP	GLP	312	Guadeloupe	Guadeloupe	Americas	Caribbean	EUR	Euro	+590	Basse-Terre	16.25	-61.583333	3579143	1	guadeloupe
+GU	GUM	316	Guam	Guam	Oceania	Micronesia	USD	United States dollar	+1671	Hagåtña	13.46666666	144.78333333	4043988	1	guam
+GT	GTM	320	Guatemala	Republic of Guatemala	Americas	Central America	GTQ	Guatemalan quetzal	+502	Guatemala City	15.5	-90.25	3595528	1	guatemala republic of guatemala
+GG	GGY	831	Guernsey	Bailiwick of Guernsey	Europe	Northern Europe	GBP	British pound	+44	St. Peter Port	49.46666666	-2.58333333	3042362	1	guernsey bailiwick of guernsey
+GN	GIN	324	Guinea	Republic of Guinea	Africa	Western Africa	GNF	Guinean franc	+224	Conakry	11	-10	2420477	1	guinea republic of guinea
+GW	GNB	624	Guinea-Bissau	Republic of Guinea-Bissau	Africa	Western Africa	XOF	West African CFA franc	+245	Bissau	12	-15	2372248	1	guinea-bissau republic of guinea-bissau
+GY	GUY	328	Guyana	Co-operative Republic of Guyana	Americas	South America	GYD	Guyanese dollar	+592	Georgetown	5	-59	3378535	1	guyana co-operative republic of guyana
+HT	HTI	332	Haiti	Republic of Haiti	Americas	Caribbean	HTG	Haitian gourde	+509	Port-au-Prince	19	-72.41666666	3723988	1	haiti republic of haiti
+HM	HMD	334	Heard Island and McDonald Islands	Heard Island and McDonald Islands	Antarctic		AUD	Dollar	+ 		-53.1	72.51666666	1547314	1	heard island and mcdonald islands
+HN	HND	340	Honduras	Republic of Honduras	Americas	Central America	HNL	Honduran lempira	+504	Tegucigalpa	15	-86.5	3608932	1	honduras republic of honduras
+HK	HKG	344	Hong Kong	Hong Kong Special Administrative Region of the People's Republic of China	Asia	Eastern Asia	HKD	Hong Kong dollar	+852	City of Victoria	22.267	114.188	1819730	1	hong kong hong kong special administrative region of the people's republic of china
+HU	HUN	348	Hungary	Hungary	Europe	Central Europe	HUF	Hungarian forint	+36	Budapest	47	20	719819	1	hungary
+IS	ISL	352	Iceland	Iceland	Europe	Northern Europe	ISK	Icelandic króna	+354	Reykjavik	65	-18	2629691	1	iceland
+IN	IND	356	India	Republic of India	Asia	Southern Asia	INR	Indian rupee	+91	New Delhi	20	77	1269750	1	india republic of india
+ID	IDN	360	Indonesia	Republic of Indonesia	Asia	South-Eastern Asia	IDR	Indonesian rupiah	+62	Jakarta	-5	120	1643084	1	indonesia republic of indonesia
+IR	IRN	364	Iran	Islamic Republic of Iran	Asia	Southern Asia	IRR	Iranian rial	+98	Tehran	32	53	130758	1	iran islamic republic of iran
+IQ	IRQ	368	Iraq	Republic of Iraq	Asia	Western Asia	IQD	Iraqi dinar	+964	Baghdad	33	44	99237	1	iraq republic of iraq
+IE	IRL	372	Ireland	Republic of Ireland	Europe	Northern Europe	EUR	Euro	+353	Dublin	53	-8	2963597	1	ireland republic of ireland
+IM	IMN	833	Isle of Man	Isle of Man	Europe	Northern Europe	GBP	British pound	+44	Douglas	54.25	-4.5	3042225	1	isle of man
+IL	ISR	376	Israel	State of Israel	Asia	Western Asia	ILS	Israeli new shekel	+972	Jerusalem	31.47	35.13	294640	1	israel state of israel
+IT	ITA	380	Italy	Italian Republic	Europe	Southern Europe	EUR	Euro	+39	Rome	42.83333333	12.83333333	3175395	1	italy italian republic
+JM	JAM	388	Jamaica	Jamaica	Americas	Caribbean	JMD	Jamaican dollar	+1876	Kingston	18.25	-77.5	3489940	1	jamaica
+JP	JPN	392	Japan	Japan	Asia	Eastern Asia	JPY	Japanese yen	+81	Tokyo	36	138	1861060	1	japan
+JE	JEY	832	Jersey	Bailiwick of Jersey	Europe	Northern Europe	GBP	British pound	+44	Saint Helier	49.25	-2.16666666	3042142	1	jersey bailiwick of jersey
+JO	JOR	400	Jordan	Hashemite Kingdom of Jordan	Asia	Western Asia	JOD	Jordanian dinar	+962	Amman	31	36	248816	1	jordan hashemite kingdom of jordan
+KZ	KAZ	398	Kazakhstan	Republic of Kazakhstan	Asia	Central Asia	KZT	Kazakhstani tenge	+76	Astana	48	68	1522867	1	kazakhstan republic of kazakhstan
+KE	KEN	404	Kenya	Republic of Kenya	Africa	Eastern Africa	KES	Kenyan shilling	+254	Nairobi	1	38	192950	1	kenya republic of kenya
+KI	KIR	296	Kiribati	Independent and Sovereign Republic of Kiribati	Oceania	Micronesia	AUD	Australian dollar	+686	South Tarawa	1.41666666	173	4030945	1	kiribati independent and sovereign republic of kiribati
+XK	UNK	0	Kosovo	Republic of Kosovo	Europe	Southeast Europe	EUR	Euro	+383	Pristina	42.666667	21.166667	831053	0	kosovo republic of kosovo
+KW	KWT	414	Kuwait	State of Kuwait	Asia	Western Asia	KWD	Kuwaiti dinar	+965	Kuwait City	29.5	45.75	285570	1	kuwait state of kuwait
+KG	KGZ	417	Kyrgyzstan	Kyrgyz Republic	Asia	Central Asia	KGS	Kyrgyzstani som	+996	Bishkek	41	75	1527747	1	kyrgyzstan kyrgyz republic
+LA	LAO	418	Laos	Lao People's Democratic Republic	Asia	South-Eastern Asia	LAK	Lao kip	+856	Vientiane	18	105	1655842	1	laos lao people's democratic republic
+LV	LVA	428	Latvia	Republic of Latvia	Europe	Northern Europe	EUR	Euro	+371	Riga	57	25	458258	1	latvia republic of latvia
+LB	LBN	422	Lebanon	Lebanese Republic	Asia	Western Asia	LBP	Lebanese pound	+961	Beirut	33.83333333	35.83333333	272103	1	lebanon lebanese republic
+LS	LSO	426	Lesotho	Kingdom of Lesotho	Africa	Southern Africa	LSL	Lesotho loti	+266	Maseru	-29.5	28.5	932692	1	lesotho kingdom of lesotho
+LR	LBR	430	Liberia	Republic of Liberia	Africa	Western Africa	LRD	Liberian dollar	+231	Monrovia	6.5	-9.5	2275384	1	liberia republic of liberia
+LY	LBY	434	Libya	State of Libya	Africa	Northern Africa	LYD	Libyan dinar	+218	Tripoli	25	17	2215636	1	libya state of libya
+LI	LIE	438	Liechtenstein	Principality of Liechtenstein	Europe	Western Europe	CHF	Swiss franc	+423	Vaduz	47.26666666	9.53333333	3042058	1	liechtenstein principality of liechtenstein
+LT	LTU	440	Lithuania	Republic of Lithuania	Europe	Northern Europe	EUR	Euro	+370	Vilnius	56	24	597427	1	lithuania republic of lithuania
+LU	LUX	442	Luxembourg	Grand Duchy of Luxembourg	Europe	Western Europe	EUR	Euro	+352	Luxembourg	49.75	6.16666666	2960313	1	luxembourg grand duchy of luxembourg
+MO	MAC	446	Macao	Macao Special Administrative Region of the People's Republic of China	Asia	Eastern Asia	MOP	Macanese pataca	+853	Macao	22.16666666	113.55	1821275	1	macao macao special administrative region of the people's republic of china macau
+MG	MDG	450	Madagascar	Republic of Madagascar	Africa	Eastern Africa	MGA	Malagasy ariary	+261	Antananarivo	-20	47	1062947	1	madagascar republic of madagascar
+MW	MWI	454	Malawi	Republic of Malawi	Africa	Eastern Africa	MWK	Malawian kwacha	+265	Lilongwe	-13.5	34	927384	1	malawi republic of malawi
+MY	MYS	458	Malaysia	Malaysia	Asia	South-Eastern Asia	MYR	Malaysian ringgit	+60	Kuala Lumpur	2.5	112.5	1733045	1	malaysia
+MV	MDV	462	Maldives	Republic of the Maldives	Asia	Southern Asia	MVR	Maldivian rufiyaa	+960	Malé	3.25	73	1282028	1	maldives republic of the maldives
+ML	MLI	466	Mali	Republic of Mali	Africa	Western Africa	XOF	West African CFA franc	+223	Bamako	17	-4	2453866	1	mali republic of mali
+MT	MLT	470	Malta	Republic of Malta	Europe	Southern Europe	EUR	Euro	+356	Valletta	35.83333333	14.58333333	2562770	1	malta republic of malta
+MH	MHL	584	Marshall Islands	Republic of the Marshall Islands	Oceania	Micronesia	USD	United States dollar	+692	Majuro	9	168	2080185	1	marshall islands republic of the marshall islands
+MQ	MTQ	474	Martinique	Martinique	Americas	Caribbean	EUR	Euro	+596	Fort-de-France	14.666667	-61	3570311	1	martinique
+MR	MRT	478	Mauritania	Islamic Republic of Mauritania	Africa	Western Africa	MRU	Mauritanian ouguiya	+222	Nouakchott	20	-12	2378080	1	mauritania islamic republic of mauritania
+MU	MUS	480	Mauritius	Republic of Mauritius	Africa	Eastern Africa	MUR	Mauritian rupee	+230	Port Louis	-20.28333333	57.55	934292	1	mauritius republic of mauritius
+YT	MYT	175	Mayotte	Department of Mayotte	Africa	Eastern Africa	EUR	Euro	+262	Mamoudzou	-12.83333333	45.16666666	1024031	1	mayotte department of mayotte
+MX	MEX	484	Mexico	United Mexican States	Americas	North America	MXN	Mexican peso	+52	Mexico City	23	-102	3996063	1	mexico united mexican states
+FM	FSM	583	Micronesia	Federated States of Micronesia	Oceania	Micronesia	USD	United States dollar	+691	Palikir	6.91666666	158.25	2081918	1	micronesia federated states of micronesia
+MD	MDA	498	Moldova	Republic of Moldova	Europe	Eastern Europe	MDL	Moldovan leu	+373	Chișinău	47	29	617790	1	moldova republic of moldova
+MC	MCO	492	Monaco	Principality of Monaco	Europe	Western Europe	EUR	Euro	+377	Monaco	43.73333333	7.4	2993457	1	monaco principality of monaco
+MN	MNG	496	Mongolia	Mongolia	Asia	Eastern Asia	MNT	Mongolian tögrög	+976	Ulan Bator	46	105	2029969	1	mongolia
+ME	MNE	499	Montenegro	Montenegro	Europe	Southeast Europe	EUR	Euro	+382	Podgorica	42.5	19.3	3194884	1	montenegro
+MS	MSR	500	Montserrat	Montserrat	Americas	Caribbean	XCD	Eastern Caribbean dollar	+1664	Plymouth	16.75	-62.2	3578097	1	montserrat
+MA	MAR	504	Morocco	Kingdom of Morocco	Africa	Northern Africa	MAD	Moroccan dirham	+212	Rabat	32	-5	2542007	1	morocco kingdom of morocco
+MZ	MOZ	508	Mozambique	Republic of Mozambique	Africa	Eastern Africa	MZN	Mozambican metical	+258	Maputo	-18.25	35	1036973	1	mozambique republic of mozambique
+MM	MMR	104	Myanmar	Republic of the Union of Myanmar	Asia	South-Eastern Asia	MMK	Burmese kyat	+95	Naypyidaw	22	98	1327865	1	myanmar republic of the union of myanmar
+NA	NAM	516	Namibia	Republic of Namibia	Africa	Southern Africa	NAD	Namibian dollar	+264	Windhoek	-22	17	3355338	1	namibia republic of namibia
+NR	NRU	520	Nauru	Republic of Nauru	Oceania	Micronesia	AUD	Australian dollar	+674	Yaren	-0.53333333	166.91666666	2110425	1	nauru republic of nauru
+NP	NPL	524	Nepal	Federal Democratic Republic of Nepal	Asia	Southern Asia	NPR	Nepalese rupee	+977	Kathmandu	28	84	1282988	1	nepal federal democratic republic of nepal
+NL	NLD	528	Netherlands	Kingdom of the Netherlands	Europe	Western Europe	EUR	Euro	+31	Amsterdam	52.5	5.75	2750405	1	netherlands kingdom of the netherlands the netherlands
+NC	NCL	540	New Caledonia	New Caledonia	Oceania	Melanesia	XPF	CFP franc	+687	Nouméa	-21.5	165.5	2139685	1	new caledonia
+NZ	NZL	554	New Zealand	New Zealand	Oceania	Australia and New Zealand	NZD	New Zealand dollar	+64	Wellington	-41	174	2186224	1	new zealand
+NI	NIC	558	Nicaragua	Republic of Nicaragua	Americas	Central America	NIO	Nicaraguan córdoba	+505	Managua	13	-85	3617476	1	nicaragua republic of nicaragua
+NE	NER	562	Niger	Republic of Niger	Africa	Western Africa	XOF	West African CFA franc	+227	Niamey	16	8	2440476	1	niger republic of niger
+NG	NGA	566	Nigeria	Federal Republic of Nigeria	Africa	Western Africa	NGN	Nigerian naira	+234	Abuja	10	8	2328926	1	nigeria federal republic of nigeria
+NU	NIU	570	Niue	Niue	Oceania	Polynesia	NZD	New Zealand dollar	+683	Alofi	-19.03333333	-169.86666666	4036232	1	niue
+NF	NFK	574	Norfolk Island	Territory of Norfolk Island	Oceania	Australia and New Zealand	AUD	Australian dollar	+672	Kingston	-29.03333333	167.95	2155115	1	norfolk island territory of norfolk island
+KP	PRK	408	North Korea	Democratic People's Republic of Korea	Asia	Eastern Asia	KPW	North Korean won	+850	Pyongyang	40	127	1873107	1	north korea democratic people's republic of korea
+MK	MKD	807	North Macedonia	Republic of North Macedonia	Europe	Southeast Europe	MKD	denar	+389	Skopje	41.83333333	22	718075	1	north macedonia republic of north macedonia macedonia
+MP	MNP	580	Northern Mariana Islands	Commonwealth of the Northern Mariana Islands	Oceania	Micronesia	USD	United States dollar	+1670	Saipan	15.2	145.75	4041468	1	northern mariana islands commonwealth of the northern mariana islands
+NO	NOR	578	Norway	Kingdom of Norway	Europe	Northern Europe	NOK	Norwegian krone	+47	Oslo	62	10	3144096	1	norway kingdom of norway
+OM	OMN	512	Oman	Sultanate of Oman	Asia	Western Asia	OMR	Omani rial	+968	Muscat	21	57	286963	1	oman sultanate of oman
+PK	PAK	586	Pakistan	Islamic Republic of Pakistan	Asia	Southern Asia	PKR	Pakistani rupee	+92	Islamabad	30	70	1168579	1	pakistan islamic republic of pakistan
+PW	PLW	585	Palau	Republic of Palau	Oceania	Micronesia	USD	United States dollar	+680	Ngerulmud	7.5	134.5	1559582	1	palau republic of palau
+PS	PSE	275	Palestine	State of Palestine	Asia	Western Asia	EGP	Egyptian pound	+970	Ramallah	31.9	35.2	6254930	1	palestine state of palestine palestinian territory
+PA	PAN	591	Panama	Republic of Panama	Americas	Central America	PAB	Panamanian balboa	+507	Panama City	9	-80	3703430	1	panama republic of panama
+PG	PNG	598	Papua New Guinea	Independent State of Papua New Guinea	Oceania	Melanesia	PGK	Papua New Guinean kina	+675	Port Moresby	-6	147	2088628	1	papua new guinea independent state of papua new guinea
+PY	PRY	600	Paraguay	Republic of Paraguay	Americas	South America	PYG	Paraguayan guaraní	+595	Asunción	-23	-58	3437598	1	paraguay republic of paraguay
+PE	PER	604	Peru	Republic of Peru	Americas	South America	PEN	Peruvian sol	+51	Lima	-10	-76	3932488	1	peru republic of peru
+PH	PHL	608	Philippines	Republic of the Philippines	Asia	South-Eastern Asia	PHP	Philippine peso	+63	Manila	13	122	1694008	1	philippines republic of the philippines
+PN	PCN	612	Pitcairn Islands	Pitcairn Group of Islands	Oceania	Polynesia	NZD	New Zealand dollar	+64	Adamstown	-25.06666666	-130.1	4030699	1	pitcairn islands pitcairn group of islands pitcairn
+PL	POL	616	Poland	Republic of Poland	Europe	Central Europe	PLN	Polish złoty	+48	Warsaw	52	20	798544	1	poland republic of poland
+PT	PRT	620	Portugal	Portuguese Republic	Europe	Southern Europe	EUR	Euro	+351	Lisbon	39.5	-8	2264397	1	portugal portuguese republic
+PR	PRI	630	Puerto Rico	Commonwealth of Puerto Rico	Americas	Caribbean	USD	United States dollar	+1787	San Juan	18.25	-66.5	4566966	1	puerto rico commonwealth of puerto rico
+QA	QAT	634	Qatar	State of Qatar	Asia	Western Asia	QAR	Qatari riyal	+974	Doha	25.5	51.25	289688	1	qatar state of qatar
+RE	REU	638	Réunion	Réunion Island	Africa	Eastern Africa	EUR	Euro	+262	Saint-Denis	-21.15	55.5	935317	1	reunion reunion island
+RO	ROU	642	Romania	Romania	Europe	Southeast Europe	RON	Romanian leu	+40	Bucharest	46	25	798549	1	romania
+RU	RUS	643	Russia	Russian Federation	Europe	Eastern Europe	RUB	Russian ruble	+73	Moscow	60	100	2017370	1	russia russian federation
+RW	RWA	646	Rwanda	Republic of Rwanda	Africa	Eastern Africa	RWF	Rwandan franc	+250	Kigali	-2	30	49518	1	rwanda republic of rwanda
+BL	BLM	652	Saint Barthélemy	Collectivity of Saint Barthélemy	Americas	Caribbean	EUR	Euro	+590	Gustavia	18.5	-63.41666666	3578476	1	saint barthelemy collectivity of saint barthelemy
+SH	SHN	654	Saint Helena	Saint Helena, Ascension and Tristan da Cunha	Africa	Western Africa	GBP	Pound sterling	+290	Jamestown	-15.95	-5.72	3370751	1	saint helena saint helena, ascension and tristan da cunha
+KN	KNA	659	Saint Kitts and Nevis	Federation of Saint Christopher and Nevis	Americas	Caribbean	XCD	Eastern Caribbean dollar	+1869	Basseterre	17.33333333	-62.75	3575174	1	saint kitts and nevis federation of saint christopher and nevis
+LC	LCA	662	Saint Lucia	Saint Lucia	Americas	Caribbean	XCD	Eastern Caribbean dollar	+1758	Castries	13.88333333	-60.96666666	3576468	1	saint lucia
+MF	MAF	663	Saint Martin	Saint Martin	Americas	Caribbean	EUR	Euro	+590	Marigot	18.08333333	-63.95	3578421	1	saint martin
+PM	SPM	666	Saint Pierre and Miquelon	Saint Pierre and Miquelon	Americas	North America	EUR	Euro	+508	Saint-Pierre	46.83333333	-56.33333333	3424932	1	saint pierre and miquelon
+VC	VCT	670	Saint Vincent and the Grenadines	Saint Vincent and the Grenadines	Americas	Caribbean	XCD	Eastern Caribbean dollar	+1784	Kingstown	13.25	-61.2	3577815	1	saint vincent and the grenadines
+WS	WSM	882	Samoa	Independent State of Samoa	Oceania	Polynesia	WST	Samoan tālā	+685	Apia	-13.58333333	-172.33333333	4034894	1	samoa independent state of samoa
+SM	SMR	674	San Marino	Most Serene Republic of San Marino	Europe	Southern Europe	EUR	Euro	+378	City of San Marino	43.76666666	12.41666666	3168068	1	san marino most serene republic of san marino
+ST	STP	678	São Tomé and Príncipe	Democratic Republic of São Tomé and Príncipe	Africa	Middle Africa	STN	São Tomé and Príncipe dobra	+239	São Tomé	1	7	2410758	1	sao tome and principe democratic republic of sao tome and principe
+SA	SAU	682	Saudi Arabia	Kingdom of Saudi Arabia	Asia	Western Asia	SAR	Saudi riyal	+966	Riyadh	25	45	102358	1	saudi arabia kingdom of saudi arabia
+SN	SEN	686	Senegal	Republic of Senegal	Africa	Western Africa	XOF	West African CFA franc	+221	Dakar	14	-14	2245662	1	senegal republic of senegal
+RS	SRB	688	Serbia	Republic of Serbia	Europe	Southeast Europe	RSD	Serbian dinar	+381	Belgrade	44	21	6290252	1	serbia republic of serbia
+SC	SYC	690	Seychelles	Republic of Seychelles	Africa	Eastern Africa	SCR	Seychellois rupee	+248	Victoria	-4.58333333	55.66666666	241170	1	seychelles republic of seychelles
+SL	SLE	694	Sierra Leone	Republic of Sierra Leone	Africa	Western Africa	SLE	Sierra Leonean leone	+232	Freetown	8.5	-11.5	2403846	1	sierra leone republic of sierra leone
+SG	SGP	702	Singapore	Republic of Singapore	Asia	South-Eastern Asia	SGD	Singapore dollar	+65	Singapore	1.36666666	103.8	1880251	1	singapore republic of singapore
+SX	SXM	534	Sint Maarten	Sint Maarten	Americas	Caribbean	XCG	Caribbean guilder	+1721	Philipsburg	18.033333	-63.05	7609695	1	sint maarten
+SK	SVK	703	Slovakia	Slovak Republic	Europe	Central Europe	EUR	Euro	+421	Bratislava	48.66666666	19.5	3057568	1	slovakia slovak republic
+SI	SVN	705	Slovenia	Republic of Slovenia	Europe	Central Europe	EUR	Euro	+386	Ljubljana	46.11666666	14.81666666	3190538	1	slovenia republic of slovenia
+SB	SLB	090	Solomon Islands	Solomon Islands	Oceania	Melanesia	SBD	Solomon Islands dollar	+677	Honiara	-8	159	2103350	1	solomon islands
+SO	SOM	706	Somalia	Federal Republic of Somalia	Africa	Eastern Africa	SOS	Somali shilling	+252	Mogadishu	10	49	51537	1	somalia federal republic of somalia
+ZA	ZAF	710	South Africa	Republic of South Africa	Africa	Southern Africa	ZAR	South African rand	+27	Pretoria	-29	24	953987	1	south africa republic of south africa
+GS	SGS	239	South Georgia	South Georgia and the South Sandwich Islands	Antarctic		SHP	Saint Helena pound	+500	King Edward Point	-54.5	-37	3474415	1	south georgia south georgia and the south sandwich islands
+KR	KOR	410	South Korea	Republic of Korea	Asia	Eastern Asia	KRW	South Korean won	+82	Seoul	37	127.5	1835841	1	south korea republic of korea
+SS	SSD	728	South Sudan	Republic of South Sudan	Africa	Middle Africa	SSP	South Sudanese pound	+211	Juba	7	30	7909807	1	south sudan republic of south sudan
+ES	ESP	724	Spain	Kingdom of Spain	Europe	Southern Europe	EUR	Euro	+34	Madrid	40	-4	2510769	1	spain kingdom of spain
+LK	LKA	144	Sri Lanka	Democratic Socialist Republic of Sri Lanka	Asia	Southern Asia	LKR	Sri Lankan rupee	+94	Colombo	7	81	1227603	1	sri lanka democratic socialist republic of sri lanka
+SD	SDN	729	Sudan	Republic of the Sudan	Africa	Northern Africa	SDG	Sudanese pound	+249	Khartoum	15	30	366755	1	sudan republic of the sudan
+SR	SUR	740	Suriname	Republic of Suriname	Americas	South America	SRD	Surinamese dollar	+597	Paramaribo	4	-56	3382998	1	suriname republic of suriname
+SJ	SJM	744	Svalbard and Jan Mayen	Svalbard og Jan Mayen	Europe	Northern Europe	NOK	krone	+4779	Longyearbyen	78	20	607072	1	svalbard and jan mayen svalbard og jan mayen
+SE	SWE	752	Sweden	Kingdom of Sweden	Europe	Northern Europe	SEK	Swedish krona	+46	Stockholm	62	15	2661886	1	sweden kingdom of sweden
+CH	CHE	756	Switzerland	Swiss Confederation	Europe	Western Europe	CHF	Swiss franc	+41	Bern	47	8	2658434	1	switzerland swiss confederation
+SY	SYR	760	Syria	Syrian Arab Republic	Asia	Western Asia	SYP	Syrian pound	+963	Damascus	35	38	163843	1	syria syrian arab republic
+TW	TWN	158	Taiwan	Republic of China (Taiwan)	Asia	Eastern Asia	TWD	New Taiwan dollar	+886	Taipei	23.5	121	1668284	1	taiwan republic of china (taiwan)
+TJ	TJK	762	Tajikistan	Republic of Tajikistan	Asia	Central Asia	TJS	Tajikistani somoni	+992	Dushanbe	39	71	1220409	1	tajikistan republic of tajikistan
+TZ	TZA	834	Tanzania	United Republic of Tanzania	Africa	Eastern Africa	TZS	Tanzanian shilling	+255	Dodoma	-6	35	149590	1	tanzania united republic of tanzania
+TH	THA	764	Thailand	Kingdom of Thailand	Asia	South-Eastern Asia	THB	Thai baht	+66	Bangkok	15	100	1605651	1	thailand kingdom of thailand
+TL	TLS	626	Timor-Leste	Democratic Republic of Timor-Leste	Asia	South-Eastern Asia	USD	United States dollar	+670	Dili	-8.83333333	125.91666666	1966436	1	timor-leste democratic republic of timor-leste timor leste east timor
+TG	TGO	768	Togo	Togolese Republic	Africa	Western Africa	XOF	West African CFA franc	+228	Lomé	8	1.16666666	2363686	1	togo togolese republic
+TK	TKL	772	Tokelau	Tokelau	Oceania	Polynesia	NZD	New Zealand dollar	+690	Fakaofo	-9	-172	4031074	1	tokelau
+TO	TON	776	Tonga	Kingdom of Tonga	Oceania	Polynesia	TOP	Tongan paʻanga	+676	Nuku'alofa	-20	-175	4032283	1	tonga kingdom of tonga
+TT	TTO	780	Trinidad and Tobago	Republic of Trinidad and Tobago	Americas	Caribbean	TTD	Trinidad and Tobago dollar	+1868	Port of Spain	11	-61	3573591	1	trinidad and tobago republic of trinidad and tobago
+TN	TUN	788	Tunisia	Tunisian Republic	Africa	Northern Africa	TND	Tunisian dinar	+216	Tunis	34	9	2464461	1	tunisia tunisian republic
+TR	TUR	792	Türkiye	Republic of Türkiye	Asia	Western Asia	TRY	Turkish lira	+90	Ankara	39	35	298795	1	turkiye republic of turkiye turkey
+TM	TKM	795	Turkmenistan	Turkmenistan	Asia	Central Asia	TMT	Turkmenistan manat	+993	Ashgabat	40	60	1218197	1	turkmenistan
+TC	TCA	796	Turks and Caicos Islands	Turks and Caicos Islands	Americas	Caribbean	USD	United States dollar	+1649	Cockburn Town	21.75	-71.58333333	3576916	1	turks and caicos islands
+TV	TUV	798	Tuvalu	Tuvalu	Oceania	Polynesia	AUD	Australian dollar	+688	Funafuti	-8	178	2110297	1	tuvalu
+UG	UGA	800	Uganda	Republic of Uganda	Africa	Eastern Africa	UGX	Ugandan shilling	+256	Kampala	1	32	226074	1	uganda republic of uganda
+UA	UKR	804	Ukraine	Ukraine	Europe	Eastern Europe	UAH	Ukrainian hryvnia	+380	Kyiv	49	32	690791	1	ukraine
+AE	ARE	784	United Arab Emirates	United Arab Emirates	Asia	Western Asia	AED	United Arab Emirates dirham	+971	Abu Dhabi	24	54	290557	1	united arab emirates
+GB	GBR	826	United Kingdom	United Kingdom of Great Britain and Northern Ireland	Europe	Northern Europe	GBP	British pound	+44	London	54	-2	2635167	1	united kingdom united kingdom of great britain and northern ireland
+US	USA	840	United States	United States of America	Americas	North America	USD	United States dollar	+1201	Washington D.C.	38	-97	6252001	1	united states united states of america
+UM	UMI	581	United States Minor Outlying Islands	United States Minor Outlying Islands	Americas	North America	USD	United States dollar	+1808		19.3	166.633333	5854968	1	united states minor outlying islands
+VI	VIR	850	United States Virgin Islands	Virgin Islands of the United States	Americas	Caribbean	USD	United States dollar	+1340	Charlotte Amalie	18.35	-64.933333	4796775	1	united states virgin islands virgin islands of the united states u.s. virgin islands
+UY	URY	858	Uruguay	Oriental Republic of Uruguay	Americas	South America	UYU	Uruguayan peso	+598	Montevideo	-33	-56	3439705	1	uruguay oriental republic of uruguay
+UZ	UZB	860	Uzbekistan	Republic of Uzbekistan	Asia	Central Asia	UZS	Uzbekistani soʻm	+998	Tashkent	41	64	1512440	1	uzbekistan republic of uzbekistan
+VU	VUT	548	Vanuatu	Republic of Vanuatu	Oceania	Melanesia	VUV	Vanuatu vatu	+678	Port Vila	-16	167	2134431	1	vanuatu republic of vanuatu
+VA	VAT	336	Vatican City	Vatican City State	Europe	Southern Europe	EUR	Euro	+3906698	Vatican City	41.9	12.45	3164670	1	vatican city vatican city state vatican holy see
+VE	VEN	862	Venezuela	Bolivarian Republic of Venezuela	Americas	South America	VES	Venezuelan bolívar soberano	+58	Caracas	8	-66	3625428	1	venezuela bolivarian republic of venezuela
+VN	VNM	704	Vietnam	Socialist Republic of Vietnam	Asia	South-Eastern Asia	VND	Vietnamese đồng	+84	Hanoi	16.16666666	107.83333333	1562822	1	vietnam socialist republic of vietnam
+WF	WLF	876	Wallis and Futuna	Territory of the Wallis and Futuna Islands	Oceania	Polynesia	XPF	CFP franc	+681	Mata-Utu	-13.3	-176.2	4034749	1	wallis and futuna territory of the wallis and futuna islands
+EH	ESH	732	Western Sahara	Sahrawi Arab Democratic Republic	Africa	Northern Africa	DZD	Algerian dinar	+2125288	El Aaiún	24.5	-13	2461445	1	western sahara sahrawi arab democratic republic
+YE	YEM	887	Yemen	Republic of Yemen	Asia	Western Asia	YER	Yemeni rial	+967	Sana'a	15	48	69543	1	yemen republic of yemen
+ZM	ZMB	894	Zambia	Republic of Zambia	Africa	Eastern Africa	ZMW	Zambian kwacha	+260	Lusaka	-15	30	895949	1	zambia republic of zambia
+ZW	ZWE	716	Zimbabwe	Republic of Zimbabwe	Africa	Eastern Africa	BWP	Botswana pula	+263	Harare	-20	30	878675	1	zimbabwe republic of zimbabwe

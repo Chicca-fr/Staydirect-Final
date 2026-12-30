@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Local SQLite database (recreated with `npm run reset`)
+server/data/*.db
+server/data/*.db-wal
+server/data/*.db-shm
+
+# Build output
+client/dist/
+
+# Environment / OS / editor files
+.env
+.env.*
+.DS_Store
+*.log
+.idea/
+.vscode/
+
+# Local working artefacts (presentation copies, chat exports, screenshots in progress)
+SD/
+exports/
+docs/final-screenshots/
+node_modules/
+.env
+backup-*.sqlite
+*.sqlite-wal
+*.sqlite-shm

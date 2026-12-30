@@ -1,0 +1,23 @@
+{
+  "name": "staydirect-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Express REST API + SQLite persistence for StayDirect (flat 3% commission booking platform)",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed": "node src/seed.js",
+    "reset": "node src/seed.js --reset",
+    "geo:update": "node scripts/update-geo-data.js",
+    "geo:import": "node scripts/import-geo.js",
+    "fx:update": "node scripts/update-fx-rates.js",
+    "fx:import": "node scripts/update-fx-rates.js --import-only",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

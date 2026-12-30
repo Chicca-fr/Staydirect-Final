@@ -1,0 +1,13 @@
+{
+  "name": "staydirect-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Repeatable Playwright browser journeys for StayDirect v9 (runs against an isolated database)",
+  "scripts": {
+    "test": "node run.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

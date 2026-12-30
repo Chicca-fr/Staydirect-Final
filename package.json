@@ -1,0 +1,15 @@
+{
+  "name": "staydirect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StayDirect — booking platform for abodes, villas, casas and inns with a flat 3% commission per booking (Vue 3 + Pinia + Express + SQLite)",
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix client && npm run reset --prefix server",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "test": "npm test --prefix server",
+    "reset": "npm run reset --prefix server"
+  }
+}
